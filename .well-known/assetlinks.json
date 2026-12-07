@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cdmtmp_boop.twa",
+        "sha256_cert_fingerprints": ["18:24:9F:38:7A:B8:FD:99:E1:90:13:D3:0D:34:4A:C9:3A:93:06:FA:EE:B7:80:B7:9B:BF:59:63:CD:58:3F:28"]
+      }
+    }]
